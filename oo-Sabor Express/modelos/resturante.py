@@ -3,7 +3,7 @@ class Restaurante:
     def __init__(self, nome, categoria):
         # self = referencia + atributos obrigatorios
         #todo restaurante vai ser criado com as mesmas caract.
-        self.nome = nome
+        self.nome = nome.title()
         self.categoria = categoria
         self._ativo = False
         Restaurante.restaurantes.append(self) #add objetos na lista
